@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://bxr2147pmjw75" path="res://wheel.gd" id="1_wfgu8"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_lcypu"]
-size = Vector3(1.80664, 0.733521, 4.37866)
+size = Vector3(1.812, 0.789, 4.314)
 
 [sub_resource type="BoxMesh" id="BoxMesh_7gpj8"]
 
